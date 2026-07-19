@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>seasonpilot — Saisonaler Affiliate-Content für Pinterest und Etsy</title>
+  <meta name="description" content="seasonpilot ist ein privates Tool von Dennisdealsde. für die Automatisierung saisonaler Affiliate-Content-Erstellung auf Pinterest und Etsy." />
+  <meta name="robots" content="index,follow" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --surface: #13131a;
+      --border: #262630;
+      --muted: #6b6b7b;
+      --fg: #e7e7ee;
+      --accent: #e60023;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, "Segoe UI", Inter, system-ui, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--border); }
+    a:hover { border-color: var(--accent); }
+    header, main, footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      max-width: 720px;
+    }
+    header .dot {
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+    header .brand {
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      font-size: 15px;
+    }
+    main {
+      padding-top: 80px;
+      padding-bottom: 80px;
+    }
+    h1 {
+      font-size: clamp(36px, 6vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .lead {
+      font-size: 19px;
+      color: var(--muted);
+      max-width: 560px;
+      margin-bottom: 40px;
+    }
+    .lead strong { color: var(--fg); font-weight: 600; }
+    h2 {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-top: 56px;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+    ul {
+      list-style: none;
+    }
+    ul li {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 16px;
+    }
+    ul li strong {
+      color: var(--accent);
+      margin-right: 6px;
+    }
+    .note {
+      margin-top: 48px;
+      padding: 20px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .note strong { color: var(--fg); }
+    footer {
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="dot"></span>
+    <span class="brand">seasonpilot</span>
+  </header>
+
+  <main>
+    <h1>Saisonaler Affiliate-Content, sauber automatisiert.</h1>
+    <p class="lead">
+      <strong>seasonpilot</strong> ist ein privates Werkzeug von
+      <strong>Dennisdealsde.</strong>, das saisonale Produktideen entdeckt,
+      passende Pinterest-Pins und Etsy-Listings entwirft und die Freigabe
+      dokumentiert. Kein Massen-Posting, kein Spam — bewusst wenige
+      hochwertige Pins pro Woche.
+    </p>
+
+    <h2>Was seasonpilot macht</h2>
+    <ul>
+      <li><strong>·</strong> Findet saisonale Affiliate-Produktideen mit Trend-Bewertung.</li>
+      <li><strong>·</strong> Entwirft Pinterest-Titel, -Beschreibung, -Keywords und einen Bild-Prompt.</li>
+      <li><strong>·</strong> Entwirft parallel passende Etsy-Titel, -Beschreibungen und -Tags.</li>
+      <li><strong>·</strong> Freigabe-Bereich: manuelle Kontrolle vor jedem echten Post.</li>
+      <li><strong>·</strong> Optional: automatische Veröffentlichung auf ein eigenes Pinterest-Board.</li>
+    </ul>
+
+    <h2>Warum</h2>
+    <ul>
+      <li><strong>·</strong> Weniger Zeit im Content-Werkzeug, mehr Zeit für die Produkte selbst.</li>
+      <li><strong>·</strong> Konsistente Qualität statt hektisches Hin-und-Her zwischen Tools.</li>
+      <li><strong>·</strong> Nur Pinterest und Etsy. Kein Instagram, kein TikTok, kein Facebook.</li>
+    </ul>
+
+    <div class="note">
+      <strong>Nutzung:</strong> seasonpilot ist ein persönliches Tool für den
+      eigenen Business-Account. Es gibt keine öffentliche Registrierung, keine
+      Nutzerdaten Dritter und keine Weitergabe an Werbenetzwerke. Details im
+      <a href="privacy.html">Datenschutz</a>.
+    </div>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> Dennisdealsde.</span>
+    <span>
+      <a href="privacy.html">Datenschutz</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:brodacki2@gmail.com">Kontakt</a>
+    </span>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

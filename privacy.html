@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Datenschutzerklärung — seasonpilot</title>
+  <meta name="description" content="Datenschutzerklärung für seasonpilot, ein privates Automations-Tool von Dennisdealsde." />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --surface: #13131a;
+      --border: #262630;
+      --muted: #6b6b7b;
+      --fg: #e7e7ee;
+      --accent: #e60023;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, "Segoe UI", Inter, system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    a { color: var(--fg); border-bottom: 1px solid var(--border); text-decoration: none; }
+    a:hover { border-color: var(--accent); }
+    header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex; align-items: center; gap: 12px;
+      padding-top: 32px; padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    header .dot { width: 12px; height: 12px; background: var(--accent); border-radius: 50%; }
+    header .brand { font-weight: 600; letter-spacing: -0.02em; font-size: 15px; }
+    main { padding-top: 56px; padding-bottom: 80px; }
+    h1 {
+      font-size: 36px; letter-spacing: -0.02em; font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .updated {
+      color: var(--muted); font-size: 14px; margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 18px; font-weight: 600;
+      margin-top: 40px; margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+    p, li { color: var(--fg); font-size: 16px; }
+    p { margin-bottom: 12px; }
+    ul { margin-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    .contact-block {
+      margin-top: 48px; padding: 20px 24px;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    .contact-block strong { color: var(--fg); }
+    footer {
+      padding: 32px 24px; border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13px;
+      display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="dot"></span>
+    <a href="index.html" style="border: none;"><span class="brand">seasonpilot</span></a>
+  </header>
+
+  <main>
+    <h1>Datenschutzerklärung</h1>
+    <p class="updated">Stand: Juli 2026</p>
+
+    <h2>1. Verantwortliche Stelle</h2>
+    <p>
+      Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang
+      mit seasonpilot ist:
+    </p>
+    <p>
+      Dennisdealsde.<br>
+      Dennis Brodacki<br>
+      E-Mail: <a href="mailto:brodacki2@gmail.com">brodacki2@gmail.com</a>
+    </p>
+
+    <h2>2. Zweck und Umfang von seasonpilot</h2>
+    <p>
+      seasonpilot ist ein privat betriebenes Werkzeug, das ausschließlich dem
+      Betreiber (Dennisdealsde.) dient. Es hilft dabei, saisonalen
+      Affiliate-Content für den eigenen Pinterest-Business-Account und den
+      eigenen Etsy-Shop zu entwerfen und zu veröffentlichen. Es gibt keine
+      öffentliche Registrierung, kein Nutzerkonto für Dritte und keine
+      angebotene Dienstleistung gegenüber Endkunden.
+    </p>
+
+    <h2>3. Verarbeitete Daten</h2>
+    <p>
+      Im Rahmen des Betriebs werden ausschließlich folgende Daten verarbeitet:
+    </p>
+    <ul>
+      <li>vom Betreiber eingegebene Produktideen, Keywords, Notizen und Affiliate-Links;</li>
+      <li>vom Pinterest-API-Zugang bereitgestellte Informationen zum eigenen Business-Account (z. B. eigene Board-IDs) — beschränkt auf das Konto des Betreibers;</li>
+      <li>keine personenbezogenen Daten Dritter, keine Daten anderer Pinterest-Nutzer.</li>
+    </ul>
+
+    <h2>4. Weitergabe an Dritte</h2>
+    <p>
+      Es findet keine Weitergabe der oben genannten Daten an Werbenetzwerke, Datenhändler
+      oder Analyse-Anbieter statt. Zur technischen Bereitstellung nutzt seasonpilot
+      folgende Auftragsverarbeiter:
+    </p>
+    <ul>
+      <li>Vercel Inc. (Hosting der Anwendung);</li>
+      <li>Supabase (Datenbank für Produktideen und Content-Entwürfe des Betreibers);</li>
+      <li>Anthropic (Text-Generierung über die Claude-API);</li>
+      <li>Replicate (Bilder für Pinterest-Pins über die Flux-API);</li>
+      <li>Pinterest (Veröffentlichung der Pins über die offizielle Pinterest-API v5).</li>
+    </ul>
+    <p>
+      Sämtliche Anfragen an diese Dienste erfolgen im Auftrag des Betreibers
+      und beziehen sich ausschließlich auf dessen eigene Inhalte und
+      Business-Accounts.
+    </p>
+
+    <h2>5. Speicherdauer</h2>
+    <p>
+      Die im Rahmen von seasonpilot erzeugten Content-Entwürfe und Metadaten
+      werden bis zum aktiven Löschen durch den Betreiber gespeichert.
+      OAuth-Access- und Refresh-Tokens werden ebenfalls bis zum Widerruf oder
+      bis zum manuellen Trennen der Pinterest-Verbindung gespeichert und
+      danach unmittelbar gelöscht.
+    </p>
+
+    <h2>6. Rechte betroffener Personen</h2>
+    <p>
+      Da seasonpilot keine Daten Dritter verarbeitet, entstehen für externe
+      Personen im Regelbetrieb keine Betroffenenrechte. Sollten Sie dennoch
+      der Meinung sein, dass Ihre Daten verarbeitet werden, wenden Sie sich
+      bitte per E-Mail an die oben genannte Kontaktadresse — Auskunft,
+      Berichtigung, Löschung und Widerspruch werden zeitnah bearbeitet.
+    </p>
+
+    <h2>7. Änderungen dieser Erklärung</h2>
+    <p>
+      Diese Datenschutzerklärung kann angepasst werden, wenn sich der Funktions­umfang
+      von seasonpilot ändert. Die jeweils aktuelle Fassung ist unter dieser URL
+      abrufbar.
+    </p>
+
+    <div class="contact-block">
+      <strong>Kontakt bei Datenschutzfragen:</strong>
+      <a href="mailto:brodacki2@gmail.com">brodacki2@gmail.com</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> Dennisdealsde.</span>
+    <span>
+      <a href="index.html">Startseite</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:brodacki2@gmail.com">Kontakt</a>
+    </span>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
