@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Balkon-Setup für Mieter unter 100 € — der komplette Guide | seasonpilot</title>
+  <meta name="description" content="Kompletter Balkon-Guide für Mieter: mit unter 100 € Budget vom tristen Beton-Balkon zur Wohlfühl-Oase. Prioritäten, Fehler vermeiden, Amazon-Empfehlungen ohne bohren." />
+  <meta name="robots" content="index,follow" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --surface: #13131a;
+      --elevated: #1a1a23;
+      --border: #262630;
+      --muted: #6b6b7b;
+      --fg: #e7e7ee;
+      --accent: #e60023;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, "Segoe UI", Inter, system-ui, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--border); }
+    a:hover { border-color: var(--accent); }
+    header, main, footer {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-top: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    header .dot {
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+    header a.brand-link {
+      border: none;
+    }
+    header .brand {
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      font-size: 15px;
+    }
+    .breadcrumb {
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .breadcrumb a { color: var(--muted); }
+    main {
+      padding-top: 12px;
+      padding-bottom: 80px;
+    }
+    h1 {
+      font-size: clamp(30px, 5vw, 44px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      margin-top: 12px;
+      margin-bottom: 12px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+    .ad-notice {
+      display: block;
+      background: var(--elevated);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 40px;
+    }
+    .ad-notice strong { color: var(--accent); font-weight: 600; }
+    p { margin-bottom: 18px; font-size: 16px; }
+    p strong { color: var(--fg); font-weight: 600; }
+    h2 {
+      font-size: 24px;
+      letter-spacing: -0.01em;
+      font-weight: 700;
+      margin-top: 48px;
+      margin-bottom: 16px;
+    }
+    h3 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 32px;
+      margin-bottom: 12px;
+    }
+    ul, ol {
+      margin-bottom: 18px;
+      padding-left: 24px;
+    }
+    li {
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+    .pick {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin: 24px 0;
+      text-decoration: none;
+      color: var(--fg);
+      border-bottom: 1px solid var(--border);
+    }
+    .pick:hover { border-color: var(--accent); }
+    .pick .tag {
+      display: inline-block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .pick .name {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .pick .why {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .pick .cta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .pick .price { color: var(--muted); }
+    .pick .arrow {
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .budget-box {
+      margin: 40px 0;
+      padding: 24px;
+      background: var(--elevated);
+      border-left: 3px solid var(--accent);
+      border-radius: 6px;
+    }
+    .budget-box h4 {
+      font-size: 15px;
+      margin-bottom: 12px;
+      color: var(--fg);
+    }
+    .budget-box table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .budget-box td {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .budget-box td:last-child {
+      text-align: right;
+      color: var(--muted);
+    }
+    .budget-box tr:last-child td {
+      border-bottom: none;
+      font-weight: 600;
+      padding-top: 12px;
+      color: var(--fg);
+    }
+    footer {
+      padding: 32px 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="dot"></span>
+    <a class="brand-link" href="index.html"><span class="brand">seasonpilot · Dennisdealsde.</span></a>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="index.html">Startseite</a> · Balkon-Guide
+    </nav>
+
+    <h1>Balkon-Setup für Mieter unter 100 €: der komplette Guide</h1>
+    <p class="meta">Stand: August 2026 · Lesezeit ca. 6 Minuten</p>
+
+    <div class="ad-notice">
+      <strong>Werbung / Affiliate-Hinweis:</strong> Die unten verlinkten
+      Amazon-Produkte sind Affiliate-Links (Amazon-Partnerprogramm,
+      Tracking-ID <code>dennisdealsde-21</code>). Wenn du darüber kaufst,
+      bekomme ich eine kleine Provision — der Preis für dich bleibt
+      unverändert.
+    </div>
+
+    <p>
+      Der Miet-Balkon in der deutschen Großstadt: 4 Quadratmeter Beton,
+      graues Geländer, direkter Blick zum Nachbarn und eine Vermieter-Klausel
+      die Bohren verbietet. Wenn du das kennst, ist dieser Guide für dich.
+      Ich zeige dir, wie du mit einem Budget <strong>unter 100 €</strong> aus
+      genau diesem Balkon eine Wohlfühl-Oase machst — ohne einen einzigen
+      Dübel in die Wand.
+    </p>
+
+    <p>
+      Ich betreibe unter <strong>Dennisdealsde.</strong> einen kleinen
+      Content-Kanal rund um Balkon-Deko und teste die Produkte selbst
+      oder recherchiere sie systematisch für die aktuelle Saison. Der
+      wichtigste Trick: Reihenfolge. Nicht alles gleichzeitig kaufen,
+      sondern in Prioritäten denken. Denn ein €30-Teppich verändert
+      optisch mehr als ein €60-Blumenkasten.
+    </p>
+
+    <h2>Die drei Prioritäten in der richtigen Reihenfolge</h2>
+
+    <p>
+      Wenn du deinen Balkon nur ein Element zur Zeit angehen kannst — was
+      immer schlauer ist als „alles auf einmal" — dann in dieser
+      Reihenfolge:
+    </p>
+
+    <ol>
+      <li><strong>Bodenfläche verwandeln.</strong> Das ist die größte optische Fläche und der schnellste „Wohnzimmer-Feeling"-Trigger.</li>
+      <li><strong>Blickfang + Sichtschutz aufbauen.</strong> Nachbar-Sichtblock plus Abendstimmung — das erlebst du jeden Tag.</li>
+      <li><strong>Sitzen und Extras.</strong> Erst wenn 1 und 2 stehen, macht neue Sitzgelegenheit wirklich Sinn.</li>
+    </ol>
+
+    <p>
+      Dazu unten die konkreten Produkte mit denen ich das gebaut hätte,
+      wenn ich heute wieder frisch anfangen müsste.
+    </p>
+
+    <h2>Priorität 1: der Boden</h2>
+
+    <p>
+      Wenn du nur eine Sache tust: kauf einen Outdoor-Teppich. Ehrlich.
+      Wieso? Weil der Boden 40–60 % der optischen Balkon-Fläche ausmacht.
+      Grau-Beton signalisiert „Abstellplatz". Ein textiles Muster
+      signalisiert „hier lebt jemand". Der Effekt vom ersten Reinstellen
+      ist so groß, dass ich Freunden regelrecht dazu rate, an diesem
+      Punkt anzufangen.
+    </p>
+
+    <p>
+      Worauf achten:
+    </p>
+
+    <ul>
+      <li><strong>Wetterfest UND UV-beständig</strong> — sonst blasst er in einer Saison aus</li>
+      <li><strong>Rutschfeste Unterseite</strong> — sonst wandert er bei jedem Stuhlrücken</li>
+      <li>Größe: <strong>eher kleiner</strong> als du denkst. Der Teppich sollte nicht die ganze Fläche füllen — sonst wirkt der Balkon noch enger. 120 × 160 cm ist für die meisten 4–6 m² Balkone perfekt.</li>
+      <li>Muster: Boho-, skandinavisch- oder geometrisches Muster verzeiht Flecken deutlich besser als einfarbig</li>
+    </ul>
+
+    <a class="pick" href="https://www.amazon.de/dp/B0B7XP1Z6L/?tag=dennisdealsde-21" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="tag">Empfehlung Boden</span>
+      <div class="name">Paco Home Outdoor-Teppich Boho 120 × 160 cm</div>
+      <div class="why">
+        Skandinavisch-Boho-Muster in Anthrazit mit 3D-Struktur. Wetterfest,
+        UV-beständig, rutschfeste Unterseite. Farben halten auch nach der
+        zweiten Saison noch.
+      </div>
+      <div class="cta-row">
+        <span class="price">ca. 40–70 €</span>
+        <span class="arrow">Auf Amazon ansehen →</span>
+      </div>
+    </a>
+
+    <h2>Priorität 2: Sichtschutz und Abendstimmung</h2>
+
+    <p>
+      Die zweite große Verwandlung passiert am Geländer. Zwei Dinge:
+      Sichtschutz gegen den Nachbarn und Lichterkette für die
+      Abendstunden. Beide sind mietfreundlich in dem Sinne, dass sie
+      mit Kabelbindern oder Kordel befestigt werden — kein Bohren, keine
+      Diskussion mit dem Vermieter, in 10 Minuten wieder abgebaut.
+    </p>
+
+    <h3>Sichtschutz: Bambusmatte</h3>
+
+    <p>
+      Bambus wirkt natürlich, blockt Blicke aber lässt Licht durch. Der
+      Klassiker mit 90 cm Höhe reicht für ein Standard-Metallgeländer
+      exakt aus. Länge: mindestens 3 Meter, damit du auch um die Ecke
+      abdeckst.
+    </p>
+
+    <a class="pick" href="https://www.amazon.de/dp/B00HXHNMG2/?tag=dennisdealsde-21" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="tag">Empfehlung Sichtschutz</span>
+      <div class="name">Bambus-Sichtschutz 90 × 300 cm ohne bohren</div>
+      <div class="why">
+        Mit Ösen zum Befestigen mit Kabelbindern oder Nylon-Kordel am
+        Geländer. Waschbar bei 30 °C, hält 2–3 Saisons. Kein Vermieter-Ärger.
+      </div>
+      <div class="cta-row">
+        <span class="price">ca. 20–35 €</span>
+        <span class="arrow">Auf Amazon ansehen →</span>
+      </div>
+    </a>
+
+    <h3>Lichterkette: Solar spart Kabel</h3>
+
+    <p>
+      Solar-Lichterketten haben zwei Vorteile gegenüber Strom-Varianten:
+      kein Verlängerungskabel durchs Fenster nötig und der Dämmerungssensor
+      schaltet sie abends automatisch ein. Warmweiß ist Pflicht — kaltweiß
+      wirkt auf dem Balkon wie ein Baumarkt-Parkplatz.
+    </p>
+
+    <a class="pick" href="https://www.amazon.de/dp/B01FJRVYAI/?tag=dennisdealsde-21" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="tag">Empfehlung Beleuchtung</span>
+      <div class="name">Salcar Solar-Lichterkette 5 m warmweiß</div>
+      <div class="why">
+        LEDs im Kugel-Design, warmweißes Licht, IP44 wasserdicht,
+        Dämmerungssensor. Amazon-Bestseller aus gutem Grund: hält
+        mehrere Saisons und die Solar-Panele überstehen auch trübe
+        Wochen.
+      </div>
+      <div class="cta-row">
+        <span class="price">ca. 15–25 €</span>
+        <span class="arrow">Auf Amazon ansehen →</span>
+      </div>
+    </a>
+
+    <h2>Priorität 3: Sitzen und Extras</h2>
+
+    <p>
+      Jetzt kommt der Feinschliff. Falls du schon einen Balkonstuhl oder
+      zwei hast, brauchst du keinen neuen — sondern nur bessere Kissen.
+      Und falls du KEINEN Sitzplatz hast, ist ein Klapptisch am Geländer
+      oft schlauer als ein Stuhl-Tisch-Set das den halben Balkon frisst.
+    </p>
+
+    <h3>Kissenbezüge zum Auffrischen bestehender Möbel</h3>
+
+    <p>
+      Wenn du billige Rattan-Sessel vom Baumarkt hast, hebt ein
+      wasserabweisender Boho-Kissenbezug den ganzen Look um zwei Klassen.
+      Und im Winter ziehst du die Bezüge einfach ab und lagerst sie im
+      Keller.
+    </p>
+
+    <a class="pick" href="https://www.amazon.de/dp/B0GHMN7NW1/?tag=dennisdealsde-21" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="tag">Empfehlung Textilien</span>
+      <div class="name">Outdoor-Kissenbezüge Boho 45 × 45 cm, 2er-Set</div>
+      <div class="why">
+        Wasserabweisender Baumwoll-Leinen-Mix, doppelseitiges Boho-Muster
+        (Türkis + Terrakotta + Senfgelb). Waschbar 30 °C ohne Farbverlust.
+      </div>
+      <div class="cta-row">
+        <span class="price">ca. 15–30 €</span>
+        <span class="arrow">Auf Amazon ansehen →</span>
+      </div>
+    </a>
+
+    <h3>Klapptisch fürs Geländer (wenn Platz für Sitzmöbel fehlt)</h3>
+
+    <p>
+      Diesen Trick habe ich lange unterschätzt: ein Hängetisch der ans
+      Geländer gehängt wird nimmt Null Bodenfläche und reicht für Kaffee,
+      Buch, oder sogar Laptop wenn du im Home-Office draußen arbeiten
+      willst. 3-fach höhenverstellbar heißt du kannst ihn zum Bar-Tisch
+      hochstellen oder zum Beistelltisch runter.
+    </p>
+
+    <a class="pick" href="https://www.amazon.de/dp/B0BVFPMPSC/?tag=dennisdealsde-21" target="_blank" rel="noopener noreferrer sponsored">
+      <span class="tag">Empfehlung Möbel</span>
+      <div class="name">Gimisgu Balkontisch klappbar 62 × 40 cm</div>
+      <div class="why">
+        Wetterfester HDPE, trägt bis 20 kg, für Geländer 6–16 cm. Nimmt
+        keine Bodenfläche weg und ist in 30 Sekunden wieder eingeklappt.
+      </div>
+      <div class="cta-row">
+        <span class="price">ca. 40–60 €</span>
+        <span class="arrow">Auf Amazon ansehen →</span>
+      </div>
+    </a>
+
+    <div class="budget-box">
+      <h4>Beispiel-Budget für unter 100 €</h4>
+      <table>
+        <tr>
+          <td>Outdoor-Teppich Boho 120 × 160</td>
+          <td>~45 €</td>
+        </tr>
+        <tr>
+          <td>Bambus-Sichtschutz 90 × 300</td>
+          <td>~25 €</td>
+        </tr>
+        <tr>
+          <td>Solar-Lichterkette 5 m warmweiß</td>
+          <td>~20 €</td>
+        </tr>
+        <tr>
+          <td>Boho-Kissenbezüge 2er-Set</td>
+          <td>~18 €</td>
+        </tr>
+        <tr>
+          <td><strong>Summe (Boden + Stimmung + Extras):</strong></td>
+          <td>~108 €</td>
+        </tr>
+      </table>
+      <p style="font-size: 13px; color: var(--muted); margin-top: 12px; margin-bottom: 0;">
+        Wer ganz strikt unter 100 € bleiben muss, lässt die Kissenbezüge
+        weg — der visuelle Effekt vom Teppich + Lichterkette allein ist
+        schon riesig.
+      </p>
+    </div>
+
+    <h2>Häufige Mieter-Sorgen (Mini-FAQ)</h2>
+
+    <h3>Darf ich das Geländer wirklich mit Kabelbindern verkleiden?</h3>
+    <p>
+      Ja. Solange keine bleibenden Spuren entstehen und die Substanz
+      des Geländers nicht beschädigt wird, ist das mietrechtlich
+      unbedenklich. Kabelbinder und Kordel hinterlassen keine Rückstände,
+      Sichtschutzmatten sind reversibel abnehmbar. Vermeide Schrauben,
+      Nieten und alles was Löcher macht.
+    </p>
+
+    <h3>Sind die Solar-Lichterketten im Winter kaputt?</h3>
+    <p>
+      Die guten (IP44 oder besser) überstehen einen deutschen Winter
+      draußen. Ich empfehle trotzdem: nach der letzten Wärmeperiode
+      (Ende Oktober) abnehmen, den Akku einmal voll laden und trocken
+      im Keller überwintern. Dann hält eine Lichterkette 3–4 Saisons.
+    </p>
+
+    <h3>Was mache ich mit den Textilien im Winter?</h3>
+    <p>
+      Kissenbezüge in einen Karton oder eine Vakuumtüte, Teppich rollen
+      und in den Keller. Wenn er wetterfest ist, könntest du ihn auch
+      draußen lassen — aber die Farben halten länger wenn du ihn im
+      Winter drinnen lagerst.
+    </p>
+
+    <h3>Was ist mit Pflanzen?</h3>
+    <p>
+      Pflanzen sind ein eigenes Kapitel und im 100-€-Budget schwer
+      unterzubringen wenn du Töpfe + Erde + Pflanzen dazu rechnest.
+      Mein Rat: erst Priorität 1–3 umsetzen, dann in Saison 2 pflanzen
+      dazu. Ein Kräuter-Set am Geländer kostet zusätzlich ca. 20–40 €
+      und ist der beste Einstieg.
+    </p>
+
+    <h2>Fazit: mit €100 realistisch machbar</h2>
+
+    <p>
+      Ein Boho-Mieter-Balkon für unter 100 € ist keine Werbe-Fantasie
+      sondern das was ich jedem Bekannten empfehle der neu einzieht.
+      Die Reihenfolge macht den Unterschied: Boden zuerst, dann
+      Sichtschutz + Licht, dann Sitzen. Wer alles auf einmal kauft und
+      falsch priorisiert, gibt gerne 300 € aus und hat trotzdem nur
+      einen halb-fertigen Balkon.
+    </p>
+
+    <p>
+      Weitere Produkt-Empfehlungen zur Balkon-Deko findest du auf der
+      <a href="index.html">Startseite</a>.
+    </p>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> Dennisdealsde. · Dennis Brodacki</span>
+    <span>
+      <a href="index.html">Startseite</a>
+      &nbsp;·&nbsp;
+      <a href="privacy.html">Datenschutz</a>
+      &nbsp;·&nbsp;
+      <a href="mailto:brodacki2@gmail.com">Kontakt</a>
+    </span>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
